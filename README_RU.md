@@ -7,7 +7,6 @@
 
 > **Преемственность проекта:** Данная разработка является развитием проекта **M5StickRadio** [https://github.com] (ранее созданного для контроллера **M5StickC Plus**). Переход на чип ESP32-S3 с PSRAM позволил добавить полноценное декодирование современных AAC/AAC+ потоков, работу с кодеком ES8311 и усилителем M5PM1, а также интеллектуальное подключение к нескольким точкам доступа Wi-Fi.
 
-<img width="480" height="270" alt="m5stickS3_radio" src="https://github.com/user-attachments/assets/efc6c2a6-50f1-4cf1-b3ff-dacfbcb6d12e" />
 ## ✨ Основные возможности
 
 * **Поддержка MP3 и AAC / AAC+**: Современный аудиодвижок **ESP32-audioI2S** с буферизацией в PSRAM (655 КБ) стабильно воспроизводит потоки любого битрейта и формата, автоматически считывая названия треков (ICY-метаданные).
@@ -18,9 +17,9 @@
 
 | Режим настройки (AP Mode) | Настройка 3 сетей Wi-Fi | Пульт управления (Web UI) |
 | :---: | :---: | :---: |
-| <img width="613" height="340" alt="ap_mode" src="https://github.com/user-attachments/assets/009091d4-aac4-4e01-bbac-d82543ea6184" />
-| <img width="4000" height="3000" alt="m5sticks3_radio" src="https://github.com/user-attachments/assets/a9b6919e-07b4-464e-99b5-c02ac52bfb7a" />
- |<img width="473" height="726" alt="web_control" src="https://github.com/user-attachments/assets/c0308059-0b2e-4c12-8de0-5d7b4b40fdcf" />|
+ <img width="613" height="340" alt="ap_mode" src="https://github.com/user-attachments/assets/009091d4-aac4-4e01-bbac-d82543ea6184" />
+ <img width="4000" height="3000" alt="m5sticks3_radio" src="https://github.com/user-attachments/assets/a9b6919e-07b4-464e-99b5-c02ac52bfb7a" />
+<img width="473" height="726" alt="web_control" src="https://github.com/user-attachments/assets/c0308059-0b2e-4c12-8de0-5d7b4b40fdcf" />
 
 ## 🎛 Аппаратное управление (Кнопки)
 
