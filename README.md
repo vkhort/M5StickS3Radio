@@ -21,9 +21,6 @@ An internet radio receiver based on the **M5StickS3** (ESP32-S3) supporting **MP
 <img width="4000" height="3000" alt="m5sticks3_radio" src="https://github.com/user-attachments/assets/9a20809d-a648-4545-974e-108906d43d06" />
 <img width="613" height="340" alt="ap_mode" src="https://github.com/user-attachments/assets/ec6d6654-e818-45a8-9422-664d6cb063b0" />
 
-| :---: | :---: | :---: |
-| ![AP Mode](docs/ap_mode.jpg) | ![Wi-Fi Setup](docs/wifi_setup.png) | ![Web Control](docs/web_control.png) |
-
 ## 🎛 Hardware Controls (Buttons)
 
 * **Power Button (Left)**:
