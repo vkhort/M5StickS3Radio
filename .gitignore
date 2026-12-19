@@ -1,0 +1,9 @@
+.pio/
+.vscode/
+build/
+test/
+*.code-workspace
+*.bin
+
+# Приватный файл контекста для ИИ
+AI_CONTEXT.md
